@@ -1,0 +1,61 @@
+{
+  "claim_posture": "hypothesis_development_not_clinical_guidance",
+  "created_utc": "2026-07-08T23:26:20Z",
+  "docx_path": "/Users/home/Vault/evaluation_reports/word/mito_sleep_mitophagy_paper/sleep_mitophagy_dementia_delay_titans_med_demo_v5.docx",
+  "figures": [
+    "/Users/home/Vault/evaluation_reports/word/mito_sleep_mitophagy_paper/figures/sleep_mitophagy_repair_mechanism.png",
+    "/Users/home/Vault/evaluation_reports/word/mito_sleep_mitophagy_paper/figures/sleep_mitophagy_falsification_ladder.png",
+    "/Users/home/Vault/evaluation_reports/word/mito_sleep_mitophagy_paper/figures/sleep_mitophagy_endpoint_gate.png"
+  ],
+  "metrics": {
+    "applicability_counts": {
+      "MCI_specific": 2,
+      "OSA_MCI_specific": 1,
+      "aging_adjacent": 2,
+      "dementia_risk_epidemiology": 2,
+      "healthy_adult_mechanistic": 2,
+      "mito_adjacent": 8,
+      "mito_adjacent_review": 1,
+      "non_applicable": 2,
+      "non_applicable_registry": 5,
+      "preclinical_dementia_model": 2,
+      "preclinical_sleep_amyloid_model": 1,
+      "young_adult_mechanistic": 1
+    },
+    "boundary_flag_count": 13,
+    "canonical_source_rows": 29,
+    "citation_completeness": 1.0,
+    "classification_warning_count": 18,
+    "contradiction_or_boundary_count": 13,
+    "core_sleep_dementia_anchor_rows": 5,
+    "dementia_mci_human_endpoint_count": 1,
+    "endpoint_counts": {
+      "CNS_clearance_biomarker": 3,
+      "cognition": 3,
+      "longitudinal_risk": 1,
+      "mechanistic_review": 1,
+      "peripheral_biomarker": 6,
+      "preclinical_cognition": 2,
+      "preclinical_orexin": 1,
+      "safety": 1,
+      "sleep_architecture": 1,
+      "sleep_intervention_cognition": 1,
+      "trial_registry": 6,
+      "unclear": 3
+    },
+    "evidence_upgraded": true,
+    "explicit_contradiction_source_rows": 3,
+    "human_dementia_specific_cognition_rows": 0,
+    "human_mci_cognition_result_rows": 1,
+    "low_relevance_registry_rows": 5,
+    "mci_trial_registry_rows": 1,
+    "preclinical_dementia_model_rows": 2,
+    "preliminary_human_cns_mechanistic_rows": 3
+  },
+  "schema": "mito_sleep_mitophagy_word_export_v1",
+  "source_packets": [
+    "/Users/home/Vault/evaluation_reports/artifacts/dementia_theory_papers/dementia_theory_paper_dt_mitophagy_immune_priming_20260706T141205Z.packet.json",
+    "/Users/home/Vault/evaluation_reports/artifacts/dementia_theory_papers/dementia_theory_paper_dt_sleep_glymphatic_mito_clearance_20260706T141205Z.packet.json"
+  ],
+  "version": "v5_final_grok_audit_revision"
+}
